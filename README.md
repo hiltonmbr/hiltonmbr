@@ -8,9 +8,9 @@ Here you’ll find projects ranging from **ETL pipelines** and **workflow automa
 
 ## 🔧 Technologies & Tools
 - **Languages:** Python, TypeScript, SQL, Bash  
-- **Frameworks & Libraries:** React, Next.js, Dash, Plotly  
+- **Frameworks & Libraries:** React, Next.js, FastApi, Dash, Plotly  
 - **Data & Workflow:** Apache Airflow, ETL, Pandas, NumPy  
-- **DevOps & Cloud:** Kubernetes, Docker, Ansible, GitHub Actions  
+- **DevOps & Cloud:** Kubernetes, Docker, Ansible, GitHub Actions, GitLab  
 - **Other:** LaTeX, Storybook, Design Systems  
 
 ---
